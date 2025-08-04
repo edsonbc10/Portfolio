@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edson Barros Cordeiro • Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-100 text-gray-800 leading-relaxed">
+  <!-- Navigation -->
+  <header class="fixed w-full bg-white/80 backdrop-blur-md z-50">
+    <nav class="container mx-auto flex justify-between items-center py-4 px-6">
+      <a href="#hero" class="text-2xl font-bold">Edson Barros Cordeiro</a>
+      <ul class="flex gap-6">
+        <li><a href="#about" class="hover:text-blue-600">About</a></li>
+        <li><a href="#projects" class="hover:text-blue-600">Projects</a></li>
+        <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('hero-bg.jpg');">
+    <div class="bg-white/90 p-8 rounded-lg text-center max-w-xl">
+      <h1 class="text-4xl font-extrabold mb-4">Hi, I'm Edson Barros Cordeiro</h1>
+      <p class="text-lg mb-6">International Computer Science graduate passionate about full-stack web development</p>
+      <div class="space-x-4">
+        <a href="https://github.com/edsonbc10" target="_blank" class="px-4 py-2 bg-gray-800 text-white rounded hover:bg-gray-700">GitHub</a>
+        <a href="https://www.linkedin.com/in/edson-barros-cordeiro-b2a15123b/" target="_blank" class="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-500">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="container mx-auto py-16 px-6">
+    <h2 class="text-3xl font-bold mb-6">About Me</h2>
+    <div class="flex flex-col md:flex-row items-center gap-8">
+      <img src="profileIMG.jpg" alt="Edson Barros Cordeiro" class="w-48 h-48 object-cover rounded-full shadow-lg">
+      <div class="flex-1">
+        <p class="mb-4">I’m an international student on the verge of graduating with a Bachelor’s in Computer Science. My passion lies in crafting robust software solutions and building intuitive front-end and back-end web applications. Throughout my studies, I’ve honed my skills through collaborative projects, hackathons, and real-world internships, and I’m eager to take on new challenges in the tech industry.</p>
+        <h3 class="font-semibold mb-2">Core Skills & Languages:</h3>
+        <ul class="flex flex-wrap gap-2">
+          <li class="px-3 py-1 bg-blue-100 rounded-full text-sm">Java</li>
+          <li class="px-3 py-1 bg-green-100 rounded-full text-sm">C++</li>
+          <li class="px-3 py-1 bg-purple-100 rounded-full text-sm">C#</li>
+          <li class="px-3 py-1 bg-yellow-100 rounded-full text-sm">HTML</li>
+          <li class="px-3 py-1 bg-indigo-100 rounded-full text-sm">JavaScript</li>
+          <li class="px-3 py-1 bg-red-100 rounded-full text-sm">Python</li>
+          <li class="px-3 py-1 bg-pink-100 rounded-full text-sm">PHP</li>
+          <li class="px-3 py-1 bg-gray-200 rounded-full text-sm">Front-End</li>
+          <li class="px-3 py-1 bg-gray-200 rounded-full text-sm">Back-End</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="bg-white py-16 px-6">
+    <div class="container mx-auto">
+      <h2 class="text-3xl font-bold mb-8 text-center">Selected Projects</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Project: Readers Contest -->
+        <div class="bg-gray-50 rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+          <img src="readers_contest.jpg" alt="Readers Contest Page" class="w-full h-40 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2"><a href="https://thesignpostwsu.com/competition/" target="_blank" class="hover:text-blue-600">Readers Contest</a></h3>
+            <p class="mb-4">A quiz platform for Weber State students to compete by answering questions based on the campus magazine, with a chance to earn dining dollars.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-xs bg-yellow-100 px-2 py-1 rounded">HTML</span>
+              <span class="text-xs bg-blue-100 px-2 py-1 rounded">CSS</span>
+              <span class="text-xs bg-green-100 px-2 py-1 rounded">WordPress</span>
+            </div>
+          </div>
+        </div>
+        <!-- Project: Weber Deals -->
+        <div class="bg-gray-50 rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+          <img src="weber_deals.jpg" alt="Weber Deals Page" class="w-full h-40 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2"><a href="https://thesignpostwsu.com/weber-deals/" target="_blank" class="hover:text-blue-600">Weber Deals</a></h3>
+            <p class="mb-4">A hub for Weber State students to find discounts and coupons at local businesses, built on WordPress.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-xs bg-yellow-100 px-2 py-1 rounded">HTML</span>
+              <span class="text-xs bg-blue-100 px-2 py-1 rounded">CSS</span>
+              <span class="text-xs bg-green-100 px-2 py-1 rounded">WordPress</span>
+            </div>
+          </div>
+        </div>
+        <!-- Project: Renting Deals -->
+        <div class="bg-gray-50 rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+          <img src="renting_deals.jpg" alt="Renting Deals Page" class="w-full h-40 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2"><a href="https://thesignpostwsu.com/renting-deals/" target="_blank" class="hover:text-blue-600">Renting Deals</a></h3>
+            <p class="mb-4">A listing portal for students to discover rental properties near campus, with filters and map integration.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-xs bg-yellow-100 px-2 py-1 rounded">HTML</span>
+              <span class="text-xs bg-blue-100 px-2 py-1 rounded">CSS</span>
+              <span class="text-xs bg-green-100 px-2 py-1 rounded">WordPress</span>
+            </div>
+          </div>
+        </div>
+        <!-- Project: UnmaskAI -->
+        <div class="bg-gray-50 rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+          <img src="unmaskai.jpg" alt="UnmaskAI Website" class="w-full h-40 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2"><a href="https://unmaskai.co" target="_blank" class="hover:text-blue-600">UnmaskAI</a></h3>
+            <p class="mb-4">Co-founded and developed a full business site using PHP, HTML, CSS, JavaScript, and SQL. AI monitoring software solution for schools. Awarded $3,000 from Weber State Microfund.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-xs bg-pink-100 px-2 py-1 rounded">PHP</span>
+              <span class="text-xs bg-yellow-100 px-2 py-1 rounded">HTML</span>
+              <span class="text-xs bg-blue-100 px-2 py-1 rounded">CSS</span>
+              <span class="text-xs bg-indigo-100 px-2 py-1 rounded">JavaScript</span>
+              <span class="text-xs bg-gray-300 px-2 py-1 rounded">SQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container mx-auto py-16 px-6">
+    <h2 class="text-3xl font-bold mb-6">Get In Touch</h2>
+    <p class="max-w-lg mx-auto text-center mb-6">I’m available for software development roles, internships, and collaboration on web application projects. Drop me a line at <a href="mailto:ebarroscordeiro@mail.weber.edu" class="text-blue-600 hover:underline">ebarroscordeiro@mail.weber.edu</a>.</p>
+    <div class="text-center">
+      <p>Connect with me:</p>
+      <a href="https://github.com/edsonbc10" target="_blank" class="mx-2 hover:text-gray-800">GitHub</a>
+      <a href="https://www.linkedin.com/in/edson-barros-cordeiro-b2a15123b/" target="_blank" class="mx-2 hover:text-blue-600">LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-gray-200 py-6">
+    <div class="container mx-auto text-center">
+      <p>&copy; 2025 Edson Barros Cordeiro. Built with ♥ and <a href="https://tailwindcss.com" target="_blank" class="underline">Tailwind CSS</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
+
+
+

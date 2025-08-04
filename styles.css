@@ -1,0 +1,26 @@
+/* Custom CSS Overrides */
+:root {
+  --primary-color: #1e3a8a;
+  --secondary-color: #2563eb;
+}
+
+/* Smooth scroll for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Section headings */
+h2 {
+  color: var(--primary-color);
+}
+
+/* Hero overlay text shadows */
+#hero div h1, #hero div p {
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+/* Project card hover effect */
+.project-card:hover {
+  transform: translateY(-4px);
+  transition: transform 0.3s ease;
+}
